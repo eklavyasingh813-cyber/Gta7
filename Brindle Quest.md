@@ -1,0 +1,1 @@
+Keys: Arrows = move · Z = A · X = B · Enter = Menu
